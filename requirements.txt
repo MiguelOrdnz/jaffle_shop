@@ -1,0 +1,1 @@
+dbt-mysql @ git+https://github.com/MiguelOrdnz/dbt-mysql@miguelordnz/utils
